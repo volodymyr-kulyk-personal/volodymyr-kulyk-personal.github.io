@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796066771|9514136';
+const CACHE_VERSION = '1796109632|16154120';
 /** @type {string} */
 const CACHE_PREFIX = 'Friends Combat-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
